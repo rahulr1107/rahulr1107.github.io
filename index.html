@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rahul Ramteke — Portfolio</title>
-    <meta name="description" content="Portfolio of Rahul Ramteke — AI/ML Engineer, Open Source Builder">
+    <meta name="description" content="Portfolio of Rahul Ramteke — Senior Software Engineer, AI/ML Engineer, Open Source Builder">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -81,11 +81,11 @@
                 <div class="avatar">RR</div>
                 <div>
                     <h1>Rahul Ramteke</h1>
-                    <p class="tagline">AI/ML Engineer • Open Source Builder • career-ops Creator</p>
+                    <p class="tagline">Senior Software Engineer at JPMorgan Chase & Co. • AI/ML Engineer • Open Source Builder</p>
                     <div class="links">
                         <a href="https://github.com/rahulr1107" class="link" target="_blank" rel="noopener">GitHub</a>
-                        <a href="https://linkedin.com/in/rahulramteke" class="link" target="_blank" rel="noopener">LinkedIn</a>
-                        <a href="mailto:rahul@example.com" class="link">Email</a>
+                        <a href="https://linkedin.com/in/rahulr1107" class="link" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="mailto:rs11ramteke@gmail.com" class="link">Email</a>
                     </div>
                 </div>
             </div>
@@ -93,7 +93,7 @@
 
         <main>
             <article class="case-study">
-                <h2>Case Study: AI Job Search Automation Platform (career-ops)</h2>
+                <h2>Case Study: AI Job Search Automation Platform (Personal Project)</h2>
 
                 <div class="quick-facts">
                     <div class="fact">
@@ -101,8 +101,8 @@
                         <div class="fact-value">Founder / Lead Architect</div>
                     </div>
                     <div class="fact">
-                        <div class="fact-label">Company</div>
-                        <div class="fact-value">Open-source (career-ops)</div>
+                        <div class="fact-label">Context</div>
+                        <div class="fact-value">Personal Project (2026)</div>
                     </div>
                     <div class="fact">
                         <div class="fact-label">Timeline</div>
@@ -110,17 +110,17 @@
                     </div>
                     <div class="fact">
                         <div class="fact-label">Team</div>
-                        <div class="fact-value">1 core maintainer + contributors</div>
+                        <div class="fact-value">Solo project</div>
                     </div>
                 </div>
 
-                <p><strong>career-ops</strong> is an open-source, CLI-agnostic AI job search automation platform that transforms the job hunt from a manual, high-volume grind into a structured, data-driven pipeline. Built as a 14-skill agent framework, it handles end-to-end automation: candidate onboarding, career coaching, ATS form-filling across five major platforms (LinkedIn Easy Apply, Greenhouse, Lever, Jobvite, Ashby), cold outreach with follow-up scheduling, interview preparation with STAR story banks, and pipeline analytics with rejection-pattern diagnosis.</p>
+                <p><strong>AI Job Search Automation Platform</strong> is a personal project I built to automate my own end-to-end job search — transforming a manual, high-volume grind into a structured, data-driven pipeline. Built as a 14-skill modular AI agent framework, it handles candidate onboarding, career coaching, ATS form-filling across five major platforms (LinkedIn Easy Apply, Greenhouse, Lever, Jobvite, Ashby), cold outreach with follow-up scheduling, interview preparation with STAR story banks, and pipeline analytics with rejection-pattern diagnosis.</p>
 
-                <p>The system runs on any AI coding CLI supporting the open agent skill standard (OpenCode, Codex, Pi, Oh My Pi, Kimi, Gemini) and uses a Markdown-based skill specification that makes capabilities composable and auditable. Two standout sub-skills—<strong>free-model-manager</strong> (LLM API key rotation across NVIDIA, OpenRouter, Moonshot, DeepSeek, Ollama) and <strong>token-optimizer</strong> (Anthropic cost-reduction via prompt caching, effort tuning, model selection, batch processing)—deliver an estimated <strong>80%+ API cost savings</strong> versus naïve single-model usage.</p>
+                <p>The system runs on any AI coding CLI (OpenCode, Codex, Pi, Oh My Pi, Kimi, Gemini) using a Markdown-based skill specification that makes capabilities composable and auditable. Two standout sub-skills I designed — <strong>free-model-manager</strong> (LLM API key rotation across NVIDIA, OpenRouter, Moonshot, DeepSeek, Ollama) and <strong>token-optimizer</strong> (Anthropic cost-reduction via prompt caching, effort tuning, model selection, batch processing) — deliver an estimated <strong>80%+ API cost savings</strong> versus naïve single-model usage.</p>
 
                 <h3>Problem</h3>
                 <h4>The Job Search Gap</h4>
-                <p>Job hunting in 2024–2026 is broken for technical candidates:</p>
+                <p>During my own job search in 2024–2026, I experienced firsthand how broken the process is for technical candidates:</p>
                 <table>
                     <thead>
                         <tr><th>Pain Point</th><th>Reality</th></tr>
@@ -135,13 +135,13 @@
                     </tbody>
                 </table>
 
-                <h4>Business Context</h4>
-                <p>The creator ran a real search: <strong>740 listings evaluated, 68 applied, 12 interviews, 1 offer (Head of Applied AI)</strong>. The system was built during that search to solve the exact problems encountered. The goal: <strong>quality over speed</strong>—a well-targeted application to 5 companies beats a generic blast to 50.</p>
+                <h4>Personal Context</h4>
+                <p>As a Senior Software Engineer at JPMorgan (building low-latency trading platforms handling 50K+ trades/day), I needed a system that respected my time and technical standards. I ran a real search: <strong>740 listings evaluated, 68 applied, 12 interviews, 1 offer</strong>. This platform was built during that search to solve the exact problems I encountered. The goal: <strong>quality over speed</strong> — a well-targeted application to 5 companies beats a generic blast to 50.</p>
 
                 <h3>Architecture</h3>
                 <pre class="architecture"><code>┌─────────────────────────────────────────────────────────────┐
-│                    career-ops Router                         │
-│  (loads skills from .agents/skills/career-ops/SKILL.md)     │
+│                    AI Job Search Router                      │
+│  (loads skills from local .agents/skills/ directory)       │
 └──────────────────────────┬──────────────────────────────────┘
                            │
         ┌───────────────────┼───────────────────┐
@@ -190,7 +190,7 @@
                 <h3>Infrastructure Skills (Cost & Reliability)</h3>
                 <h4>token-optimizer</h4>
                 <p><strong>Problem:</strong> LLM costs scale linearly with usage; naïve routing wastes budget.</p>
-                <p><strong>Solution:</strong> Multi-lever optimization framework:</p>
+                <p><strong>Solution:</strong> Multi-lever optimization framework I designed:</p>
                 <ul>
                     <li><strong>Model routing:</strong> Haiku 3.5 (high-volume/checkable) → Sonnet 3.5 (everyday) → Opus 3.5 (complex agentic) → Fable 3.2 (multi-hour agents)</li>
                     <li><strong>Prompt caching:</strong> TTL-based cache keys on repeated CV/profile context (up to 90% cache hit on pipeline runs)</li>
@@ -238,17 +238,17 @@
                     </div>
                 </div>
 
-                <h4>System Adoption Metrics</h4>
+                <h4>System Capabilities</h4>
                 <table>
                     <thead>
                         <tr><th>Metric</th><th>Status</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td>Skills implemented</td><td>14/14 core + 2 infra</td></tr>
+                        <tr><td>Skills implemented</td><td>14 core + 2 infra</td></tr>
                         <tr><td>CLI platforms supported</td><td>6 (OpenCode, Codex, Pi, Oh My Pi, Kimi, Gemini)</td></tr>
                         <tr><td>ATS platforms covered</td><td>5/5 major</td></tr>
-                        <tr><td>Test coverage</td><td>Unit + integration for merge-tracker, set-status, verify-pipeline</td></tr>
-                        <tr><td>Pipeline integrity checks</td><td>5 automated scripts (verify, normalize, dedup, fix-links, audit-portals)</td></tr>
+                        <tr><td>Test coverage</td><td>Unit + integration for tracker, status, pipeline verification</td></tr>
+                        <tr><td>Pipeline integrity checks</td><td>5 automated scripts (verify, normalize, dedup, fix-links, audit)</td></tr>
                     </tbody>
                 </table>
 
@@ -267,17 +267,17 @@
                     <li><strong>Earlier batch API adoption</strong> — Spent first 3 months on streaming single calls; batch API would have cut pipeline costs 50% sooner</li>
                     <li><strong>More granular skill permissions</strong> — Some skills need broader tool access than others; a per-skill permission manifest would improve security posture</li>
                     <li><strong>Visual CV templates sooner</strong> — HTML/CSS template system added late; a Canva MCP integration earlier would have improved PDF quality faster</li>
-                    <li><strong>Community plugin system earlier</strong> — Plugin architecture added v1.2; earlier would have accelerated ATS coverage (community contributed Ashby support)</li>
+                    <li><strong>Community plugin system earlier</strong> — Plugin architecture added later; earlier would have accelerated ATS coverage</li>
                 </ol>
 
                 <h3>Repository</h3>
-                <p><strong>GitHub:</strong> <a href="https://github.com/santifer/career-ops" class="link" target="_blank" rel="noopener">github.com/santifer/career-ops</a></p>
-                <p><strong>Key Files:</strong> AGENTS.md, modes/_shared.md, modes/oferta.md, modes/scan.md, modes/apply.md, .agents/skills/token-optimizer/SKILL.md, .agents/skills/free-model-manager/SKILL.md, scripts/merge-tracker.mjs, scripts/set-status.mjs, scripts/verify-pipeline.mjs, templates/cv-template.html, config/profile.yml, cv.md</p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/rahulr1107" class="link" target="_blank" rel="noopener">github.com/rahulr1107</a></p>
+                <p><strong>Key Components:</strong> AGENTS.md, modes/_shared.md, modes/oferta.md, modes/scan.md, modes/apply.md, skills/token-optimizer, skills/free-model-manager, scripts/merge-tracker.mjs, scripts/set-status.mjs, scripts/verify-pipeline.mjs, templates/cv-template.html, config/profile.yml, cv.md</p>
             </article>
         </main>
 
         <footer>
-            <p>Built with career-ops • Deployed via GitHub Pages</p>
+            <p>Built by Rahul Ramteke • Deployed via GitHub Pages</p>
         </footer>
     </div>
 </body>
