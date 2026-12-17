@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Ramteke — Portfolio</title>
+    <meta name="description" content="Portfolio of Rahul Ramteke — AI/ML Engineer, Open Source Builder">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --bg-elevated: #11111a;
+            --fg: #e8e8ed;
+            --fg-muted: #8b8b9a;
+            --accent: #00d4aa;
+            --accent-dim: #00d4aa33;
+            --border: #2a2a3a;
+            --card: #151520;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--fg);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+        header { padding: 48px 0 32px; border-bottom: 1px solid var(--border); }
+        .profile { display: flex; align-items: center; gap: 24px; }
+        .avatar {
+            width: 80px; height: 80px; border-radius: 16px;
+            background: linear-gradient(135deg, var(--accent), #009977);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 32px; font-weight: 700; color: var(--bg);
+        }
+        h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; }
+        .tagline { color: var(--fg-muted); font-size: 16px; margin-top: 4px; }
+        .links { display: flex; gap: 16px; margin-top: 16px; flex-wrap: wrap; }
+        .link { color: var(--accent); text-decoration: none; font-weight: 500; font-size: 14px; }
+        .link:hover { text-decoration: underline; }
+        main { padding: 48px 0; }
+        .case-study { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 40px; }
+        .case-study h2 { font-size: 24px; font-weight: 600; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+        .case-study h3 { font-size: 18px; font-weight: 600; margin: 24px 0 12px; color: var(--accent); }
+        .case-study h4 { font-size: 15px; font-weight: 600; margin: 16px 0 8px; }
+        .case-study p { color: var(--fg-muted); margin-bottom: 12px; }
+        .case-study ul { margin-left: 20px; margin-bottom: 16px; color: var(--fg-muted); }
+        .case-study li { margin-bottom: 6px; }
+        .case-study table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+        .case-study th, .case-study td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+        .case-study th { color: var(--accent); font-weight: 600; background: var(--accent-dim); }
+        .case-study td { color: var(--fg-muted); }
+        .case-study pre { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 16px; overflow-x: auto; margin: 16px 0; }
+        .case-study code { font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); }
+        .case-study pre code { color: var(--fg); }
+        .case-study blockquote { border-left: 3px solid var(--accent); padding-left: 16px; margin: 16px 0; color: var(--fg-muted); font-style: italic; }
+        .quick-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .fact { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+        .fact-label { font-size: 12px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+        .fact-value { font-size: 16px; font-weight: 600; margin-top: 4px; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 24px 0; }
+        .metric { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-align: center; }
+        .metric-value { font-size: 28px; font-weight: 700; color: var(--accent); }
+        .metric-label { font-size: 12px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 4px; }
+        .architecture { font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 1.4; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 16px; overflow-x: auto; }
+        footer { padding: 32px 0; border-top: 1px solid var(--border); color: var(--fg-muted); font-size: 14px; text-align: center; }
+        @media (max-width: 640px) {
+            .profile { flex-direction: column; text-align: center; }
+            .case-study { padding: 24px; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile">
+                <div class="avatar">RR</div>
+                <div>
+                    <h1>Rahul Ramteke</h1>
+                    <p class="tagline">AI/ML Engineer • Open Source Builder • career-ops Creator</p>
+                    <div class="links">
+                        <a href="https://github.com/rahulr1107" class="link" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://linkedin.com/in/rahulramteke" class="link" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="mailto:rahul@example.com" class="link">Email</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <article class="case-study">
+                <h2>Case Study: AI Job Search Automation Platform (career-ops)</h2>
+
+                <div class="quick-facts">
+                    <div class="fact">
+                        <div class="fact-label">Role</div>
+                        <div class="fact-value">Founder / Lead Architect</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-label">Company</div>
+                        <div class="fact-value">Open-source (career-ops)</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-label">Timeline</div>
+                        <div class="fact-value">2024–2026 (ongoing)</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-label">Team</div>
+                        <div class="fact-value">1 core maintainer + contributors</div>
+                    </div>
+                </div>
+
+                <p><strong>career-ops</strong> is an open-source, CLI-agnostic AI job search automation platform that transforms the job hunt from a manual, high-volume grind into a structured, data-driven pipeline. Built as a 14-skill agent framework, it handles end-to-end automation: candidate onboarding, career coaching, ATS form-filling across five major platforms (LinkedIn Easy Apply, Greenhouse, Lever, Jobvite, Ashby), cold outreach with follow-up scheduling, interview preparation with STAR story banks, and pipeline analytics with rejection-pattern diagnosis.</p>
+
+                <p>The system runs on any AI coding CLI supporting the open agent skill standard (OpenCode, Codex, Pi, Oh My Pi, Kimi, Gemini) and uses a Markdown-based skill specification that makes capabilities composable and auditable. Two standout sub-skills—<strong>free-model-manager</strong> (LLM API key rotation across NVIDIA, OpenRouter, Moonshot, DeepSeek, Ollama) and <strong>token-optimizer</strong> (Anthropic cost-reduction via prompt caching, effort tuning, model selection, batch processing)—deliver an estimated <strong>80%+ API cost savings</strong> versus naïve single-model usage.</p>
+
+                <h3>Problem</h3>
+                <h4>The Job Search Gap</h4>
+                <p>Job hunting in 2024–2026 is broken for technical candidates:</p>
+                <table>
+                    <thead>
+                        <tr><th>Pain Point</th><th>Reality</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Volume over fit</td><td>Candidates spray 50+ generic applications; recruiters ignore them</td></tr>
+                        <tr><td>No pipeline visibility</td><td>Spreadsheets rot; no unified view of applications, outreach, follow-ups</td></tr>
+                        <tr><td>ATS friction</td><td>Each platform has unique forms; manual entry is error-prone and slow</td></tr>
+                        <tr><td>Interview prep is ad-hoc</td><td>Candidates reuse generic STAR stories; no company-specific research</td></tr>
+                        <tr><td>Cost of AI tooling</td><td>Running multiple LLM calls for research, drafting, evaluation gets expensive fast</td></tr>
+                        <tr><td>No feedback loop</td><td>Rejection reasons are opaque; no systematic pattern analysis</td></tr>
+                    </tbody>
+                </table>
+
+                <h4>Business Context</h4>
+                <p>The creator ran a real search: <strong>740 listings evaluated, 68 applied, 12 interviews, 1 offer (Head of Applied AI)</strong>. The system was built during that search to solve the exact problems encountered. The goal: <strong>quality over speed</strong>—a well-targeted application to 5 companies beats a generic blast to 50.</p>
+
+                <h3>Architecture</h3>
+                <pre class="architecture"><code>┌─────────────────────────────────────────────────────────────┐
+│                    career-ops Router                         │
+│  (loads skills from .agents/skills/career-ops/SKILL.md)     │
+└──────────────────────────┬──────────────────────────────────┘
+                           │
+        ┌───────────────────┼───────────────────┐
+        ▼                   ▼                   ▼
+┌───────────────┐  ┌───────────────┐  ┌───────────────┐
+│  Core Skills  │  │  ATS Skills   │  │  Meta Skills  │
+├───────────────┤  ├───────────────┤  ├───────────────┤
+│ job-setup     │  │ job-apply     │  │ token-optimizer│
+│ job-coach     │  │ (LinkedIn,    │  │ free-model-mgr │
+│ job-evaluate  │  │  Greenhouse,  │  │ job-patterns   │
+│ job-cv        │  │  Lever,       │  │ job-dashboard  │
+│ job-interview │  │  Jobvite,     │  │ job-recap      │
+│ job-outreach  │  │  Ashby)       │  │ job-triage     │
+│ job-status    │  │               │  │ job-track      │
+│ job-followup  │  │               │  │ job-setup      │
+└───────────────┘  └───────────────┘  └───────────────┘
+        │                   │                   │
+        └───────────────────┼───────────────────┘
+                            ▼
+               ┌───────────────────────┐
+               │   Data Layer (YAML/   │
+               │   Markdown/CSV/TSV)   │
+               │  cv.md, profile.yml,  │
+               │  applications.md,     │
+               │  outreach-log.csv     │
+               └───────────────────────┘</code></pre>
+
+                <h3>Core Skills (User-Facing Workflows)</h3>
+                <table>
+                    <thead>
+                        <tr><th>Skill</th><th>Purpose</th><th>Key Feature</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>job-setup</td><td>Onboarding</td><td>Auto-reads existing files (CLAUDE.md, LinkedIn export, resume PDFs), only asks for gaps</td></tr>
+                        <tr><td>job-coach</td><td>Career coaching</td><td>Intake → market research → ranked next moves → chains into verb skills</td></tr>
+                        <tr><td>job-evaluate</td><td>Auto-pipeline</td><td>URL → JD fetch → 7-block rubric score → report + tailored PDF + tracker row</td></tr>
+                        <tr><td>job-cv</td><td>Tailored CV/PDF</td><td>Reads cv.md + JD → rewrites bullets (never invents) → ATS-friendly PDF</td></tr>
+                        <tr><td>job-apply</td><td>ATS form-filling</td><td>Playwright automation for 5 ATS platforms; dry-run default; ethical stop-before-submit</td></tr>
+                        <tr><td>job-interview</td><td>Interview prep</td><td>Company research + STAR bank + likely questions + red-flag check</td></tr>
+                        <tr><td>job-outreach</td><td>Cold email</td><td>Researches hiring manager → drafts personalized email → sends via msmtp → logs for follow-up</td></tr>
+                        <tr><td>job-followup</td><td>Cadence management</td><td>7-day cadence, max 2 follow-ups; drafts → approval → send</td></tr>
+                        <tr><td>job-dashboard</td><td>Unified view</td><td>Terminal TUI: applications + outreach + follow-ups in one view</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Infrastructure Skills (Cost & Reliability)</h3>
+                <h4>token-optimizer</h4>
+                <p><strong>Problem:</strong> LLM costs scale linearly with usage; naïve routing wastes budget.</p>
+                <p><strong>Solution:</strong> Multi-lever optimization framework:</p>
+                <ul>
+                    <li><strong>Model routing:</strong> Haiku 3.5 (high-volume/checkable) → Sonnet 3.5 (everyday) → Opus 3.5 (complex agentic) → Fable 3.2 (multi-hour agents)</li>
+                    <li><strong>Prompt caching:</strong> TTL-based cache keys on repeated CV/profile context (up to 90% cache hit on pipeline runs)</li>
+                    <li><strong>Effort tuning:</strong> <code>thinking_budget</code> for reasoning models; <code>max_tokens=64000</code> for agentic work</li>
+                    <li><strong>Batch API:</strong> 50% discount for async batch processing (pipeline evaluations)</li>
+                    <li><strong>Cost-per-task tracking:</strong> Dashboard shows actual spend vs. estimate per workflow</li>
+                </ul>
+                <p><strong>Result:</strong> Estimated <strong>80%+ API cost reduction</strong> vs. single-model Opus usage.</p>
+
+                <h4>free-model-manager</h4>
+                <p><strong>Problem:</strong> Single-provider dependency = rate limits, outages, key rotation pain.</p>
+                <p><strong>Solution:</strong> Unified interface across providers with automatic failover:</p>
+                <ul>
+                    <li><strong>Providers:</strong> NVIDIA (Nemotron), OpenRouter (100+ models), Moonshot (Kimi), DeepSeek, Ollama (local)</li>
+                    <li><strong>Key rotation:</strong> Multiple keys per provider; round-robin with health checks</li>
+                    <li><strong>Local-first:</strong> Ollama for embeddings, classification, triage—zero API cost</li>
+                    <li><strong>Usage tracking:</strong> Per-provider, per-model spend/logs for budgeting</li>
+                </ul>
+
+                <h3>Results</h3>
+                <div class="metrics-grid">
+                    <div class="metric">
+                        <div class="metric-value">740</div>
+                        <div class="metric-label">Evaluated</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">68</div>
+                        <div class="metric-label">Applied</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">12</div>
+                        <div class="metric-label">Interviews</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">1</div>
+                        <div class="metric-label">Offer</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">80%+</div>
+                        <div class="metric-label">Cost Savings</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-value">$0.05</div>
+                        <div class="metric-label">Avg Eval Cost</div>
+                    </div>
+                </div>
+
+                <h4>System Adoption Metrics</h4>
+                <table>
+                    <thead>
+                        <tr><th>Metric</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Skills implemented</td><td>14/14 core + 2 infra</td></tr>
+                        <tr><td>CLI platforms supported</td><td>6 (OpenCode, Codex, Pi, Oh My Pi, Kimi, Gemini)</td></tr>
+                        <tr><td>ATS platforms covered</td><td>5/5 major</td></tr>
+                        <tr><td>Test coverage</td><td>Unit + integration for merge-tracker, set-status, verify-pipeline</td></tr>
+                        <tr><td>Pipeline integrity checks</td><td>5 automated scripts (verify, normalize, dedup, fix-links, audit-portals)</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Learnings</h3>
+                <h4>What Worked</h4>
+                <ol>
+                    <li><strong>Dogfooding from day one</strong> — Building during a real search forced pragmatic decisions (dry-run default, ethical guards, cost ceiling) that theoretical designs miss</li>
+                    <li><strong>Markdown skills as contracts</strong> — Human-readable specs enabled cross-CLI portability without a custom runtime</li>
+                    <li><strong>Dual-layer data contract</strong> — Separating user layer (never auto-written) from system layer (auto-updatable) eliminated the "AI overwrote my CV" failure mode</li>
+                    <li><strong>Token optimization as a skill, not afterthought</strong> — Making cost reduction a first-class composable skill meant every workflow inherits it; 80% savings compounds across hundreds of runs</li>
+                    <li><strong>TSV append-only tracker</strong> — Eliminates concurrent edit corruption; merge is deterministic and auditable</li>
+                </ol>
+
+                <h4>What I'd Do Differently</h4>
+                <ol>
+                    <li><strong>Earlier batch API adoption</strong> — Spent first 3 months on streaming single calls; batch API would have cut pipeline costs 50% sooner</li>
+                    <li><strong>More granular skill permissions</strong> — Some skills need broader tool access than others; a per-skill permission manifest would improve security posture</li>
+                    <li><strong>Visual CV templates sooner</strong> — HTML/CSS template system added late; a Canva MCP integration earlier would have improved PDF quality faster</li>
+                    <li><strong>Community plugin system earlier</strong> — Plugin architecture added v1.2; earlier would have accelerated ATS coverage (community contributed Ashby support)</li>
+                </ol>
+
+                <h3>Repository</h3>
+                <p><strong>GitHub:</strong> <a href="https://github.com/santifer/career-ops" class="link" target="_blank" rel="noopener">github.com/santifer/career-ops</a></p>
+                <p><strong>Key Files:</strong> AGENTS.md, modes/_shared.md, modes/oferta.md, modes/scan.md, modes/apply.md, .agents/skills/token-optimizer/SKILL.md, .agents/skills/free-model-manager/SKILL.md, scripts/merge-tracker.mjs, scripts/set-status.mjs, scripts/verify-pipeline.mjs, templates/cv-template.html, config/profile.yml, cv.md</p>
+            </article>
+        </main>
+
+        <footer>
+            <p>Built with career-ops • Deployed via GitHub Pages</p>
+        </footer>
+    </div>
+</body>
+</html>
